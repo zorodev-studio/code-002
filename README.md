@@ -35,3 +35,27 @@
 <p align="center">
   <a href="https://github.com/zorodev-studio"><img src="assets/btn-studio.svg" height="50" alt="More from Zorodev"></a>
 </p>
+
+<details>
+<summary>Read this page as text</summary>
+
+**code-002**: A private, local-first operating system for your life.
+
+**What it does**
+
+- **Game Vault**: Games, editions, play sessions and completion
+- **Anime Vault**: Series, episodes, progress and ratings
+- **Project Vault**: Projects, tasks, milestones and deployments
+- **Freelance Vault**: Clients, contracts, invoices and revenue
+- **Gym coach**: An AI coach that plans workouts and meals
+- **Works offline**: Installable app that syncs when back online
+
+**Built with:** Next.js, React, TypeScript, Tailwind CSS, NestJS, PostgreSQL, IndexedDB, PWA
+
+**Status:** Live demo coming soon
+
+**Source code:** private. This page shows what it is, how it looks and where it runs.
+
+**Contact:** [zorodev.exe@gmail.com](mailto:zorodev.exe@gmail.com?subject=code-002)
+
+</details>
